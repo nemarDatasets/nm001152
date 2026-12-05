@@ -1,0 +1,24 @@
+{
+  "Name": "PSG-IPA: A PolySomnoGraphic Inter-scorer Performance Assessment database",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Diego Alvarez-Estevez"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.13026/esx0-nw71",
+      "URL": "https://physionet.org/content/psg-ipa/1.0.0/"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0275530",
+    "https://physionet.org/content/psg-ipa/1.0.0/"
+  ],
+  "EthicsApprovals": [
+    "Under these conditions the study obtained approval of the local Medical Ethics Committee (Medisch Ethische Toestsingscomissie Zuidwest Holland) under code MTEC-19- 065, who considered that the protocol did not fall under the scope of the Medical Scientific Research Involving Human Subjects Act (WMO) and that no explicit informed consent was required by participants. (https://doi.org/10.1371/journal.pone.0275530)"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

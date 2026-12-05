@@ -1,0 +1,14 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+EEG F4-M1	EEG	uV	0.2	1.6	ElectroEncephaloGram	256	good	n/a
+EEG C4-M1	EEG	uV	0.2	1.6	ElectroEncephaloGram	256	good	n/a
+EEG O2-M1	EEG	uV	0.2	1.6	ElectroEncephaloGram	256	good	n/a
+EMG chin	EMG	uV	0.2	1.6	ElectroMyoGram	256	good	n/a
+EOG E1-M2	EOG	uV	0.2	1.6	ElectroOculoGram	256	good	n/a
+EOG E2-M2	EOG	uV	0.2	1.6	ElectroOculoGram	256	good	n/a
+ECG	ECG	uV	0.2	1.6	ElectroCardioGram	256	good	n/a
+EMG LAT	EMG	uV	0.2	1.6	ElectroMyoGram	128	good	n/a
+EMG RAT	EMG	uV	0.2	1.6	ElectroMyoGram	128	good	n/a
+Resp nasal	RESP	n/a	0.2	1.6	Respiration	256	good	n/a
+Resp abdomen	RESP	n/a	0.2	1.6	Respiration	32	good	n/a
+Resp chest	RESP	n/a	0.2	1.6	Respiration	32	good	n/a
+SaO2	MISC	n/a	0.2	1.6	Miscellaneous	4	good	n/a
