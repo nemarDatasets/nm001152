@@ -1,11 +1,41 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "PSG-IPA: A PolySomnoGraphic Inter-scorer Performance Assessment database",
+  "description": "The PSG-IPA database comprises 20 overnight polysomnography recordings (about 153 hours in total) from 20 subjects, organized into four scoring-task groups: EEG arousals, limb movements, respiratory events and sleep stages. The recordings include EEG, EOG, chin and leg EMG, ECG and respiratory channels. The source release was built to study inter-scorer variability among 12 expert sleep technologists and to compare computer-assisted with unassisted visual scoring. It also supports development and benchmarking of automated sleep stage and event detection algorithms. This BIDS deposit contains the raw EDF recordings only.",
+  "methods_description": "Twenty polysomnography recordings, four groups of five, covering EEG, EOG, chin and lower-limb EMG, ECG and respiratory derivations, were converted to BIDS EEG with a sampling frequency of 256 Hz. EDF files were copied unmodified apart from header anonymisation. In the source study, 12 expert sleep technologists scored the recordings manually and with computer assistance. Those scoring annotations are not included in this BIDS deposit.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Diego Alvarez-Estevez": {
       "orcid": "0000-0001-5790-0577"
     }
   },
+  "keywords": [
+    {
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "sleep staging"
+    },
+    {
+      "term": "inter-scorer variability"
+    },
+    {
+      "term": "arousals"
+    },
+    {
+      "term": "limb movements"
+    },
+    {
+      "term": "respiratory events"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.13026/esx0-nw71",
@@ -28,14 +58,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "PSG-IPA: A PolySomnoGraphic Inter-scorer Performance Assessment database",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "2.50 GB (21 files)"
   ],
@@ -45,29 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "The PSG-IPA database comprises 20 full-night polysomnography recordings (about 153 hours) with multi-expert scoring from 12 independent sleep technologists. It was built to study inter-scorer variability in sleep stage, EEG arousal, limb movement and respiratory event scoring. It also compares computer-assisted (semi-automatic) scoring with unassisted visual analysis. Signals include EEG, EOG, chin and leg EMG, ECG and respiratory derivations. This BIDS version is a signal-identical conversion of the PhysioNet release.",
-  "methods_description": "Twenty PSG recordings in EDF format, sampled at 256 Hz, are organized into four scoring task groups: EEG arousals, limb movements, respiratory events and sleep stages. Each group holds five recordings. Signals were left unmodified during BIDS conversion, and only header date and patient fields were anonymised. Scoring annotations are not included in this BIDS deposit.",
-  "keywords": [
-    {
-      "term": "Polysomnography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
-    },
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "sleep staging"
-    },
-    {
-      "term": "inter-scorer variability"
-    },
-    {
-      "term": "computer-assisted scoring"
-    },
-    {
-      "term": "sleep"
-    }
-  ],
-  "source_hash": "46390e5bef3da1796e7b6c25f9c2258d6f104f9c4b165834f479277563fa4913"
+  "source_hash": "d7049295017ecabb2a973656d8a6f3d532e947aa9ebf1f5ecfb4adfcedb9f021"
 }
