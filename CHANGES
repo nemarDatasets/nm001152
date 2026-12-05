@@ -1,3 +1,9 @@
+1.0.2 2026-12-05
+  - EthicsApprovals and README ethics line: character-exact sentence of the PhysioNet record (section Ethics), without the appended URL.
+  - README: participant-count sentence states the 20 recordings from 20 different subjects (record cohort table and paper).
+  - README: PSG-IPA written as in the record.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
