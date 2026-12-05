@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PSG-IPA: A PolySomnoGraphic Inter-scorer Performance Assessment database",
-  "description": "The PSG-IPA database comprises 20 overnight polysomnography recordings (about 153 hours in total) from 20 subjects, organized into four scoring-task groups: EEG arousals, limb movements, respiratory events and sleep stages. The recordings include EEG, EOG, chin and leg EMG, ECG and respiratory channels. The source release was built to study inter-scorer variability among 12 expert sleep technologists and to compare computer-assisted with unassisted visual scoring. It also supports development and benchmarking of automated sleep stage and event detection algorithms. This BIDS deposit contains the raw EDF recordings only.",
-  "methods_description": "Twenty polysomnography recordings, four groups of five, covering EEG, EOG, chin and lower-limb EMG, ECG and respiratory derivations, were converted to BIDS EEG with a sampling frequency of 256 Hz. EDF files were copied unmodified apart from header anonymisation. In the source study, 12 expert sleep technologists scored the recordings manually and with computer assistance. Those scoring annotations are not included in this BIDS deposit.",
+  "description": "This BIDS deposit contains 20 overnight polysomnography (PSG) recordings (about 153 hours in total) from 20 subjects, taken from the PSG-IPA (PolySomnoGraphic Inter-scorer Performance Assessment) database on PhysioNet. The recordings include EEG, EOG, chin and leg EMG, ECG and respiratory channels. They are organised in four groups of five recordings, labelled by the upstream scoring task: EEG arousals, limb movements, respiratory events and sleep stages. The upstream study used these recordings to examine inter-scorer variability and to compare computer-assisted scoring with unassisted visual analysis. This deposit is a signal-identical conversion of the raw recordings only. The upstream scoring annotation files (manual, semi-automatic and automatic scorings by 12 scorers) are NOT included and are available from the PhysioNet record. The recordings can be used for developing and evaluating automated sleep staging and event detection algorithms.",
+  "methods_description": "The recordings are sampled at 256 Hz. This deposit contains only the raw EDF recordings from the upstream PhysioNet record, one BIDS recording per upstream file, and no scoring annotations. EDF files were copied unmodified (no filtering, resampling or channel removal) apart from anonymised header date, patient and recording fields. The task labels (eegarousals, limbmovements, respiration, sleepstages) come from the upstream group folder names. According to the upstream study (Alvarez-Estevez et al., 2022) and not this deposit, the recordings were scored by 12 independent expert sleep technologists using manual and computer-assisted (semi-automatic) scoring across four task groups of five recordings each. Those annotations are available only in the upstream record.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,22 +18,30 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
     },
     {
+      "term": "Sleep Stages",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012894"
+    },
+    {
       "term": "EEG"
+    },
+    {
+      "term": "EOG"
+    },
+    {
+      "term": "EMG"
     },
     {
       "term": "sleep staging"
     },
     {
+      "term": "sleep scoring"
+    },
+    {
       "term": "inter-scorer variability"
     },
     {
-      "term": "arousals"
-    },
-    {
-      "term": "limb movements"
-    },
-    {
-      "term": "respiratory events"
+      "term": "automated scoring"
     }
   ],
   "related_identifiers": [
@@ -69,8 +77,9 @@
   "formats": [
     ".edf",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d7049295017ecabb2a973656d8a6f3d532e947aa9ebf1f5ecfb4adfcedb9f021"
+  "source_hash": "6add3110a07e6ae4bfc972fbb30e3006e8209ba28b0a617f8da1d74dc811123d"
 }
