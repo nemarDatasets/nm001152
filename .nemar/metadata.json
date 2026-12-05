@@ -1,0 +1,73 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Diego Alvarez-Estevez": {
+      "orcid": "0000-0001-5790-0577"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.13026/esx0-nw71",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0275530",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001152",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001152",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "PSG-IPA: A PolySomnoGraphic Inter-scorer Performance Assessment database",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.50 GB (21 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "The PSG-IPA database comprises 20 full-night polysomnography recordings (about 153 hours) with multi-expert scoring from 12 independent sleep technologists. It was built to study inter-scorer variability in sleep stage, EEG arousal, limb movement and respiratory event scoring. It also compares computer-assisted (semi-automatic) scoring with unassisted visual analysis. Signals include EEG, EOG, chin and leg EMG, ECG and respiratory derivations. This BIDS version is a signal-identical conversion of the PhysioNet release.",
+  "methods_description": "Twenty PSG recordings in EDF format, sampled at 256 Hz, are organized into four scoring task groups: EEG arousals, limb movements, respiratory events and sleep stages. Each group holds five recordings. Signals were left unmodified during BIDS conversion, and only header date and patient fields were anonymised. Scoring annotations are not included in this BIDS deposit.",
+  "keywords": [
+    {
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "sleep staging"
+    },
+    {
+      "term": "inter-scorer variability"
+    },
+    {
+      "term": "computer-assisted scoring"
+    },
+    {
+      "term": "sleep"
+    }
+  ],
+  "source_hash": "46390e5bef3da1796e7b6c25f9c2258d6f104f9c4b165834f479277563fa4913"
+}
